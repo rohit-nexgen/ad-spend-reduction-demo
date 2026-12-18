@@ -1,0 +1,19 @@
+campaign_id,campaign_name,advertiser,channel,objective,performance_profile,daily_budget_usd,is_synthetic
+CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,180.00,true
+CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,220.00,true
+CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,150.00,true
+CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,260.00,true
+CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,120.00,true
+CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,200.00,true
+CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,60.00,true
+CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,240.00,true
+CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,130.00,true
+CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,210.00,true
+CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,190.00,true
+CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,230.00,true
+CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,170.00,true
+CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,140.00,true
+CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,250.00,true
+CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,200.00,true
+CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,40.00,true
+CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,90.00,true

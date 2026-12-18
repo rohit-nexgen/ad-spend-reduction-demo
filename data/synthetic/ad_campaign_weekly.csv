@@ -1,0 +1,217 @@
+weekly_id,week_index,week_start,days_in_week,campaign_id,campaign_name,advertiser,channel,objective,performance_profile,spend_usd,impressions,clicks,conversions,revenue_usd,ctr,conversion_rate,cpc_usd,cpa_usd,roas,is_synthetic
+ADW-0001,1,2026-09-07,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1108.11,28989,1439,96,6169.52,0.049640,0.066713,0.77,11.54,5.5676,true
+ADW-0002,1,2026-09-07,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1399.78,148736,1557,10,627.75,0.010468,0.006423,0.90,139.98,0.4485,true
+ADW-0003,1,2026-09-07,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,907.31,185349,379,17,1482.19,0.002045,0.044855,2.39,53.37,1.6336,true
+ADW-0004,1,2026-09-07,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1639.04,70123,1877,113,10527.12,0.026767,0.060202,0.87,14.50,6.4227,true
+ADW-0005,1,2026-09-07,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,747.23,60437,770,25,1658.40,0.012741,0.032468,0.97,29.89,2.2194,true
+ADW-0006,1,2026-09-07,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1251.56,145652,2201,28,2302.29,0.015111,0.012721,0.57,44.70,1.8395,true
+ADW-0007,1,2026-09-07,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,376.63,56265,1330,62,3796.24,0.023638,0.046617,0.28,6.07,10.0795,true
+ADW-0008,1,2026-09-07,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1580.04,42603,1646,130,10903.83,0.038636,0.078979,0.96,12.15,6.9010,true
+ADW-0009,1,2026-09-07,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,811.79,172811,258,4,254.68,0.001493,0.015504,3.15,202.95,0.3137,true
+ADW-0010,1,2026-09-07,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1274.35,66073,2260,144,11708.95,0.034205,0.063717,0.56,8.85,9.1882,true
+ADW-0011,1,2026-09-07,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1230.95,107043,1420,42,2602.71,0.013266,0.029577,0.87,29.31,2.1144,true
+ADW-0012,1,2026-09-07,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1482.98,37925,1962,158,13002.22,0.051734,0.080530,0.76,9.39,8.7676,true
+ADW-0013,1,2026-09-07,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1046.42,95419,1360,67,5308.59,0.014253,0.049265,0.77,15.62,5.0731,true
+ADW-0014,1,2026-09-07,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,881.36,25991,1337,113,8144.02,0.051441,0.084518,0.66,7.80,9.2403,true
+ADW-0015,1,2026-09-07,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1637.35,132057,1314,8,495.45,0.009950,0.006088,1.25,204.67,0.3026,true
+ADW-0016,1,2026-09-07,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1272.02,62721,1917,81,6378.03,0.030564,0.042254,0.66,15.70,5.0141,true
+ADW-0017,1,2026-09-07,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,245.69,36675,907,50,3126.82,0.024731,0.055127,0.27,4.91,12.7267,true
+ADW-0018,1,2026-09-07,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,559.42,138618,906,38,2915.99,0.006536,0.041943,0.62,14.72,5.2125,true
+ADW-0019,2,2026-09-14,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1135.38,31054,1512,94,6046.61,0.048689,0.062169,0.75,12.08,5.3256,true
+ADW-0020,2,2026-09-14,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1357.33,147543,1583,13,856.63,0.010729,0.008212,0.86,104.41,0.6311,true
+ADW-0021,2,2026-09-14,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,965.98,192539,357,8,662.58,0.001854,0.022409,2.71,120.75,0.6859,true
+ADW-0022,2,2026-09-14,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1648.93,69982,1994,132,11794.11,0.028493,0.066199,0.83,12.49,7.1526,true
+ADW-0023,2,2026-09-14,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,776.85,62287,824,30,1870.73,0.013229,0.036408,0.94,25.89,2.4081,true
+ADW-0024,2,2026-09-14,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1268.66,144808,2120,32,2883.07,0.014640,0.015094,0.60,39.65,2.2725,true
+ADW-0025,2,2026-09-14,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,392.08,56752,1329,61,3652.86,0.023418,0.045899,0.30,6.43,9.3166,true
+ADW-0026,2,2026-09-14,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1580.60,43351,1598,119,10076.07,0.036862,0.074468,0.99,13.28,6.3748,true
+ADW-0027,2,2026-09-14,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,825.19,166730,242,7,439.21,0.001451,0.028926,3.41,117.88,0.5323,true
+ADW-0028,2,2026-09-14,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1324.85,70216,2459,133,10882.95,0.035021,0.054087,0.54,9.96,8.2145,true
+ADW-0029,2,2026-09-14,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1207.86,104628,1364,41,2477.43,0.013037,0.030059,0.89,29.46,2.0511,true
+ADW-0030,2,2026-09-14,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1495.09,36049,1858,133,11071.12,0.051541,0.071582,0.80,11.24,7.4050,true
+ADW-0031,2,2026-09-14,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1099.18,97486,1405,87,6967.98,0.014412,0.061922,0.78,12.63,6.3393,true
+ADW-0032,2,2026-09-14,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,908.87,26358,1327,111,8077.03,0.050345,0.083647,0.68,8.19,8.8869,true
+ADW-0033,2,2026-09-14,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1534.70,126630,1204,8,412.03,0.009508,0.006645,1.27,191.84,0.2685,true
+ADW-0034,2,2026-09-14,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1281.69,61455,1897,87,6794.63,0.030868,0.045862,0.68,14.73,5.3013,true
+ADW-0035,2,2026-09-14,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,259.41,39001,977,48,2798.74,0.025051,0.049130,0.27,5.40,10.7889,true
+ADW-0036,2,2026-09-14,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,566.28,144873,940,42,3300.24,0.006488,0.044681,0.60,13.48,5.8279,true
+ADW-0037,3,2026-09-21,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1122.39,29812,1505,109,7079.57,0.050483,0.072425,0.75,10.30,6.3076,true
+ADW-0038,3,2026-09-21,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1418.98,148445,1546,10,695.21,0.010415,0.006468,0.92,141.90,0.4899,true
+ADW-0039,3,2026-09-21,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,942.83,188328,356,10,774.22,0.001890,0.028090,2.65,94.28,0.8212,true
+ADW-0040,3,2026-09-21,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1612.18,65890,1790,130,11631.77,0.027166,0.072626,0.90,12.40,7.2149,true
+ADW-0041,3,2026-09-21,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,737.55,60932,765,30,1801.73,0.012555,0.039216,0.96,24.58,2.4429,true
+ADW-0042,3,2026-09-21,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1238.32,142692,2117,29,2525.73,0.014836,0.013699,0.58,42.70,2.0396,true
+ADW-0043,3,2026-09-21,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,369.59,54170,1275,47,2811.01,0.023537,0.036863,0.29,7.86,7.6058,true
+ADW-0044,3,2026-09-21,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1529.28,42787,1589,120,9964.29,0.037137,0.075519,0.96,12.74,6.5157,true
+ADW-0045,3,2026-09-21,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,800.78,162377,278,4,264.40,0.001712,0.014388,2.88,200.19,0.3302,true
+ADW-0046,3,2026-09-21,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1343.54,68277,2232,112,9212.24,0.032690,0.050179,0.60,12.00,6.8567,true
+ADW-0047,3,2026-09-21,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1251.03,104724,1254,33,1959.43,0.011974,0.026316,1.00,37.91,1.5663,true
+ADW-0048,3,2026-09-21,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1408.30,36023,1770,126,11139.52,0.049135,0.071186,0.80,11.18,7.9099,true
+ADW-0049,3,2026-09-21,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1066.81,97620,1477,88,6868.64,0.015130,0.059580,0.72,12.12,6.4385,true
+ADW-0050,3,2026-09-21,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,896.09,26937,1386,82,5928.49,0.051453,0.059163,0.65,10.93,6.6160,true
+ADW-0051,3,2026-09-21,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1549.31,123892,1186,10,502.11,0.009573,0.008432,1.31,154.93,0.3241,true
+ADW-0052,3,2026-09-21,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1268.72,60285,1986,109,8312.71,0.032944,0.054884,0.64,11.64,6.5520,true
+ADW-0053,3,2026-09-21,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,255.36,36099,942,52,3254.65,0.026095,0.055202,0.27,4.91,12.7453,true
+ADW-0054,3,2026-09-21,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,561.46,139806,864,28,2212.04,0.006180,0.032407,0.65,20.05,3.9398,true
+ADW-0055,4,2026-09-28,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1091.07,30497,1495,95,5828.07,0.049021,0.063545,0.73,11.48,5.3416,true
+ADW-0056,4,2026-09-28,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1422.09,153591,1615,14,948.24,0.010515,0.008669,0.88,101.58,0.6668,true
+ADW-0057,4,2026-09-28,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,953.22,184234,327,11,888.62,0.001775,0.033639,2.92,86.66,0.9322,true
+ADW-0058,4,2026-09-28,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1645.53,69758,1941,130,11560.78,0.027825,0.066976,0.85,12.66,7.0256,true
+ADW-0059,4,2026-09-28,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,721.75,60693,764,27,1747.77,0.012588,0.035340,0.94,26.73,2.4216,true
+ADW-0060,4,2026-09-28,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1269.14,143102,2114,18,1484.51,0.014773,0.008515,0.60,70.51,1.1697,true
+ADW-0061,4,2026-09-28,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,397.37,59119,1336,56,3394.52,0.022598,0.041916,0.30,7.10,8.5425,true
+ADW-0062,4,2026-09-28,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1468.44,40554,1435,75,6201.39,0.035385,0.052265,1.02,19.58,4.2231,true
+ADW-0063,4,2026-09-28,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,819.68,168497,277,10,659.80,0.001644,0.036101,2.96,81.97,0.8049,true
+ADW-0064,4,2026-09-28,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1335.60,67269,2248,107,8784.51,0.033418,0.047598,0.59,12.48,6.5772,true
+ADW-0065,4,2026-09-28,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1283.78,111400,1255,23,1378.50,0.011266,0.018327,1.02,55.82,1.0738,true
+ADW-0066,4,2026-09-28,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1503.40,37608,1884,139,11827.62,0.050096,0.073779,0.80,10.82,7.8672,true
+ADW-0067,4,2026-09-28,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1041.33,90934,1357,78,6420.46,0.014923,0.057480,0.77,13.35,6.1656,true
+ADW-0068,4,2026-09-28,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,843.08,25445,1294,114,8045.41,0.050855,0.088099,0.65,7.40,9.5429,true
+ADW-0069,4,2026-09-28,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1642.45,132037,1295,14,819.24,0.009808,0.010811,1.27,117.32,0.4988,true
+ADW-0070,4,2026-09-28,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1267.95,61558,2071,92,7163.95,0.033643,0.044423,0.61,13.78,5.6500,true
+ADW-0071,4,2026-09-28,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,242.54,34672,863,40,2391.29,0.024890,0.046350,0.28,6.06,9.8594,true
+ADW-0072,4,2026-09-28,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,579.01,148538,943,30,2504.02,0.006349,0.031813,0.61,19.30,4.3247,true
+ADW-0073,5,2026-10-05,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1142.84,31072,1458,126,8080.41,0.046923,0.086420,0.78,9.07,7.0705,true
+ADW-0074,5,2026-10-05,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1381.14,150428,1550,11,580.55,0.010304,0.007097,0.89,125.56,0.4203,true
+ADW-0075,5,2026-10-05,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,996.19,200696,409,15,1408.78,0.002038,0.036675,2.44,66.41,1.4142,true
+ADW-0076,5,2026-10-05,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1669.11,68378,1936,124,10731.66,0.028313,0.064050,0.86,13.46,6.4296,true
+ADW-0077,5,2026-10-05,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,745.05,60070,781,23,1555.79,0.013001,0.029449,0.95,32.39,2.0882,true
+ADW-0078,5,2026-10-05,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1311.89,154509,2307,38,3280.79,0.014931,0.016472,0.57,34.52,2.5008,true
+ADW-0079,5,2026-10-05,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,371.67,54711,1216,55,3243.49,0.022226,0.045230,0.31,6.76,8.7268,true
+ADW-0080,5,2026-10-05,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1625.55,44428,1349,88,7317.28,0.030364,0.065234,1.21,18.47,4.5014,true
+ADW-0081,5,2026-10-05,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,844.35,174564,233,5,334.39,0.001335,0.021459,3.62,168.87,0.3960,true
+ADW-0082,5,2026-10-05,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1334.23,66248,2257,145,11810.27,0.034069,0.064245,0.59,9.20,8.8517,true
+ADW-0083,5,2026-10-05,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1306.07,117606,1295,27,1756.15,0.011011,0.020849,1.01,48.37,1.3446,true
+ADW-0084,5,2026-10-05,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1488.51,36956,1873,120,9611.26,0.050682,0.064068,0.79,12.40,6.4570,true
+ADW-0085,5,2026-10-05,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1026.55,93229,1414,80,6616.94,0.015167,0.056577,0.73,12.83,6.4458,true
+ADW-0086,5,2026-10-05,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,884.66,26378,1322,112,7795.52,0.050118,0.084720,0.67,7.90,8.8119,true
+ADW-0087,5,2026-10-05,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1571.52,130743,1290,13,771.50,0.009867,0.010078,1.22,120.89,0.4909,true
+ADW-0088,5,2026-10-05,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1241.79,58863,1968,104,7864.93,0.033434,0.052846,0.63,11.94,6.3335,true
+ADW-0089,5,2026-10-05,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,249.04,35704,929,56,3381.13,0.026019,0.060280,0.27,4.45,13.5767,true
+ADW-0090,5,2026-10-05,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,582.63,145599,995,39,3106.11,0.006834,0.039196,0.59,14.94,5.3312,true
+ADW-0091,6,2026-10-12,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1177.93,32199,1611,126,8103.37,0.050033,0.078212,0.73,9.35,6.8793,true
+ADW-0092,6,2026-10-12,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1341.42,137870,1426,14,807.29,0.010343,0.009818,0.94,95.82,0.6018,true
+ADW-0093,6,2026-10-12,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,949.13,193265,379,14,1194.65,0.001961,0.036939,2.50,67.80,1.2587,true
+ADW-0094,6,2026-10-12,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1562.49,68082,1876,121,10478.85,0.027555,0.064499,0.83,12.91,6.7065,true
+ADW-0095,6,2026-10-12,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,715.44,56780,767,24,1595.59,0.013508,0.031291,0.93,29.81,2.2302,true
+ADW-0096,6,2026-10-12,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1348.11,151150,2285,30,2382.97,0.015117,0.013129,0.59,44.94,1.7676,true
+ADW-0097,6,2026-10-12,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,368.80,56117,1299,59,3711.50,0.023148,0.045420,0.28,6.25,10.0637,true
+ADW-0098,6,2026-10-12,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1603.76,45766,1319,74,5790.80,0.028821,0.056103,1.22,21.67,3.6108,true
+ADW-0099,6,2026-10-12,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,839.47,173493,248,8,567.07,0.001429,0.032258,3.38,104.93,0.6755,true
+ADW-0100,6,2026-10-12,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1323.76,67349,2412,142,11697.18,0.035813,0.058872,0.55,9.32,8.8363,true
+ADW-0101,6,2026-10-12,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1294.72,110092,1132,23,1416.34,0.010282,0.020318,1.14,56.29,1.0939,true
+ADW-0102,6,2026-10-12,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1385.54,34277,1760,134,11050.80,0.051346,0.076136,0.79,10.34,7.9758,true
+ADW-0103,6,2026-10-12,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1063.95,96145,1496,85,7034.60,0.015560,0.056818,0.71,12.52,6.6118,true
+ADW-0104,6,2026-10-12,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,826.20,23968,1211,108,8003.19,0.050526,0.089182,0.68,7.65,9.6867,true
+ADW-0105,6,2026-10-12,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1601.70,130021,1298,9,559.36,0.009983,0.006934,1.23,177.97,0.3492,true
+ADW-0106,6,2026-10-12,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1248.83,63032,2125,114,8849.47,0.033713,0.053647,0.59,10.95,7.0862,true
+ADW-0107,6,2026-10-12,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,258.61,38426,1027,48,2847.88,0.026727,0.046738,0.25,5.39,11.0123,true
+ADW-0108,6,2026-10-12,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,544.68,140655,914,28,2208.18,0.006498,0.030635,0.60,19.45,4.0541,true
+ADW-0109,7,2026-10-19,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1093.20,30388,1492,102,6294.41,0.049098,0.068365,0.73,10.72,5.7578,true
+ADW-0110,7,2026-10-19,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1406.48,149894,1622,15,963.68,0.010821,0.009248,0.87,93.77,0.6852,true
+ADW-0111,7,2026-10-19,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,951.53,188161,350,15,1370.91,0.001860,0.042857,2.72,63.44,1.4407,true
+ADW-0112,7,2026-10-19,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1640.55,69228,2010,156,14280.01,0.029034,0.077612,0.82,10.52,8.7044,true
+ADW-0113,7,2026-10-19,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,752.10,62371,769,23,1421.09,0.012329,0.029909,0.98,32.70,1.8895,true
+ADW-0114,7,2026-10-19,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1228.21,140409,2067,24,1986.71,0.014721,0.011611,0.59,51.18,1.6176,true
+ADW-0115,7,2026-10-19,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,355.74,52474,1256,56,3341.44,0.023936,0.044586,0.28,6.35,9.3929,true
+ADW-0116,7,2026-10-19,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1660.87,43941,1285,56,4631.03,0.029244,0.043580,1.29,29.66,2.7883,true
+ADW-0117,7,2026-10-19,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,802.05,171490,291,7,462.76,0.001697,0.024055,2.76,114.58,0.5770,true
+ADW-0118,7,2026-10-19,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1367.36,70539,2425,133,10335.43,0.034378,0.054845,0.56,10.28,7.5587,true
+ADW-0119,7,2026-10-19,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1296.24,114161,1155,24,1518.82,0.010117,0.020779,1.12,54.01,1.1717,true
+ADW-0120,7,2026-10-19,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1445.02,37334,1890,133,10887.80,0.050624,0.070370,0.76,10.86,7.5347,true
+ADW-0121,7,2026-10-19,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1029.49,92096,1478,77,6429.92,0.016048,0.052097,0.70,13.37,6.2457,true
+ADW-0122,7,2026-10-19,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,868.69,25951,1250,110,8028.40,0.048168,0.088000,0.69,7.90,9.2420,true
+ADW-0123,7,2026-10-19,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1546.53,127070,1230,6,318.69,0.009680,0.004878,1.26,257.75,0.2061,true
+ADW-0124,7,2026-10-19,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1264.32,59951,2077,109,8167.31,0.034645,0.052480,0.61,11.60,6.4598,true
+ADW-0125,7,2026-10-19,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,253.99,38331,969,38,2203.02,0.025280,0.039216,0.26,6.68,8.6736,true
+ADW-0126,7,2026-10-19,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,542.33,136986,961,48,3681.31,0.007015,0.049948,0.56,11.30,6.7880,true
+ADW-0127,8,2026-10-26,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1184.68,32306,1569,131,8060.88,0.048567,0.083493,0.76,9.04,6.8043,true
+ADW-0128,8,2026-10-26,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1497.92,149489,1586,15,990.31,0.010609,0.009458,0.94,99.86,0.6611,true
+ADW-0129,8,2026-10-26,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,964.71,191965,349,14,1222.02,0.001818,0.040115,2.76,68.91,1.2667,true
+ADW-0130,8,2026-10-26,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1626.20,69360,1928,144,12744.03,0.027797,0.074689,0.84,11.29,7.8367,true
+ADW-0131,8,2026-10-26,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,777.70,64125,836,23,1524.22,0.013037,0.027512,0.93,33.81,1.9599,true
+ADW-0132,8,2026-10-26,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1326.24,156794,2346,23,2100.15,0.014962,0.009804,0.57,57.66,1.5835,true
+ADW-0133,8,2026-10-26,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,379.18,56585,1299,50,3179.13,0.022957,0.038491,0.29,7.58,8.3842,true
+ADW-0134,8,2026-10-26,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1637.00,44941,1150,50,4401.35,0.025589,0.043478,1.42,32.74,2.6887,true
+ADW-0135,8,2026-10-26,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,824.96,166890,256,6,427.61,0.001534,0.023438,3.22,137.49,0.5183,true
+ADW-0136,8,2026-10-26,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1338.10,65029,2256,136,10647.55,0.034692,0.060284,0.59,9.84,7.9572,true
+ADW-0137,8,2026-10-26,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1330.42,114948,1040,20,1115.01,0.009048,0.019231,1.28,66.52,0.8381,true
+ADW-0138,8,2026-10-26,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1455.65,35687,1883,135,11519.74,0.052764,0.071694,0.77,10.78,7.9138,true
+ADW-0139,8,2026-10-26,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1090.70,95185,1498,119,9459.52,0.015738,0.079439,0.73,9.17,8.6729,true
+ADW-0140,8,2026-10-26,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,830.86,24135,1191,91,6529.76,0.049347,0.076406,0.70,9.13,7.8590,true
+ADW-0141,8,2026-10-26,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1548.37,126456,1195,14,810.70,0.009450,0.011715,1.30,110.60,0.5236,true
+ADW-0142,8,2026-10-26,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1237.22,59242,2056,131,10492.38,0.034705,0.063716,0.60,9.44,8.4806,true
+ADW-0143,8,2026-10-26,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,239.35,34766,905,44,2678.29,0.026031,0.048619,0.26,5.44,11.1898,true
+ADW-0144,8,2026-10-26,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,548.09,144359,921,45,3516.22,0.006380,0.048860,0.60,12.18,6.4154,true
+ADW-0145,9,2026-11-02,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1154.22,30357,1485,124,7813.55,0.048918,0.083502,0.78,9.31,6.7695,true
+ADW-0146,9,2026-11-02,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1381.15,142629,1459,11,642.63,0.010229,0.007539,0.95,125.56,0.4653,true
+ADW-0147,9,2026-11-02,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,968.82,195713,389,10,851.79,0.001988,0.025707,2.49,96.88,0.8792,true
+ADW-0148,9,2026-11-02,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1627.83,69608,1880,121,10516.90,0.027008,0.064362,0.87,13.45,6.4607,true
+ADW-0149,9,2026-11-02,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,756.77,62327,832,24,1470.36,0.013349,0.028846,0.91,31.53,1.9429,true
+ADW-0150,9,2026-11-02,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1255.73,150737,2258,34,2956.11,0.014980,0.015058,0.56,36.93,2.3541,true
+ADW-0151,9,2026-11-02,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,385.27,58221,1370,52,3209.80,0.023531,0.037956,0.28,7.41,8.3313,true
+ADW-0152,9,2026-11-02,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1639.44,43992,1016,35,2790.97,0.023095,0.034449,1.61,46.84,1.7024,true
+ADW-0153,9,2026-11-02,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,814.52,170245,237,10,732.47,0.001392,0.042194,3.44,81.45,0.8993,true
+ADW-0154,9,2026-11-02,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1279.39,63849,2222,138,10954.52,0.034801,0.062106,0.58,9.27,8.5623,true
+ADW-0155,9,2026-11-02,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1305.52,111016,861,17,1031.95,0.007756,0.019744,1.52,76.80,0.7905,true
+ADW-0156,9,2026-11-02,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1499.24,37510,1913,141,11881.25,0.051000,0.073706,0.78,10.63,7.9248,true
+ADW-0157,9,2026-11-02,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1110.56,97209,1640,133,10229.86,0.016871,0.081098,0.68,8.35,9.2114,true
+ADW-0158,9,2026-11-02,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,896.67,26611,1297,100,7476.35,0.048739,0.077101,0.69,8.97,8.3379,true
+ADW-0159,9,2026-11-02,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1532.34,120208,1256,6,410.05,0.010449,0.004777,1.22,255.39,0.2676,true
+ADW-0160,9,2026-11-02,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1252.83,62002,2248,132,10393.43,0.036257,0.058719,0.56,9.49,8.2960,true
+ADW-0161,9,2026-11-02,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,241.77,35136,923,45,2868.15,0.026269,0.048754,0.26,5.37,11.8631,true
+ADW-0162,9,2026-11-02,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,570.40,146131,952,32,2596.10,0.006515,0.033613,0.60,17.82,4.5514,true
+ADW-0163,10,2026-11-09,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1114.77,29017,1465,111,6934.19,0.050488,0.075768,0.76,10.04,6.2203,true
+ADW-0164,10,2026-11-09,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1456.61,148912,1514,10,644.17,0.010167,0.006605,0.96,145.66,0.4422,true
+ADW-0165,10,2026-11-09,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,985.17,197749,376,19,1544.82,0.001901,0.050532,2.62,51.85,1.5681,true
+ADW-0166,10,2026-11-09,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1596.44,68709,1910,139,12665.27,0.027798,0.072775,0.84,11.49,7.9334,true
+ADW-0167,10,2026-11-09,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,731.29,60960,820,20,1168.99,0.013451,0.024390,0.89,36.56,1.5985,true
+ADW-0168,10,2026-11-09,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1303.26,146675,2148,28,2556.49,0.014645,0.013035,0.61,46.55,1.9616,true
+ADW-0169,10,2026-11-09,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,372.21,55314,1270,68,3988.31,0.022960,0.053543,0.29,5.47,10.7152,true
+ADW-0170,10,2026-11-09,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1625.54,45499,1003,36,3214.56,0.022044,0.035892,1.62,45.15,1.9775,true
+ADW-0171,10,2026-11-09,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,842.22,175002,280,5,368.45,0.001600,0.017857,3.01,168.44,0.4375,true
+ADW-0172,10,2026-11-09,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1379.81,70380,2389,150,12155.47,0.033944,0.062788,0.58,9.20,8.8095,true
+ADW-0173,10,2026-11-09,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1285.95,109688,834,9,539.38,0.007603,0.010791,1.54,142.88,0.4194,true
+ADW-0174,10,2026-11-09,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1475.37,35248,1772,136,11434.55,0.050272,0.076749,0.83,10.85,7.7503,true
+ADW-0175,10,2026-11-09,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1077.77,95501,1555,104,8130.18,0.016283,0.066881,0.69,10.36,7.5435,true
+ADW-0176,10,2026-11-09,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,874.22,25108,1243,87,6581.35,0.049506,0.069992,0.70,10.05,7.5283,true
+ADW-0177,10,2026-11-09,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1623.92,125692,1313,9,552.73,0.010446,0.006855,1.24,180.44,0.3404,true
+ADW-0178,10,2026-11-09,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1271.92,62255,2283,167,12718.38,0.036672,0.073149,0.56,7.62,9.9994,true
+ADW-0179,10,2026-11-09,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,257.69,37523,942,41,2435.06,0.025105,0.043524,0.27,6.29,9.4496,true
+ADW-0180,10,2026-11-09,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,532.48,134495,866,30,2375.28,0.006439,0.034642,0.61,17.75,4.4608,true
+ADW-0181,11,2026-11-16,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1163.02,31983,1521,105,6529.78,0.047557,0.069034,0.76,11.08,5.6145,true
+ADW-0182,11,2026-11-16,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1389.58,147806,1551,14,924.00,0.010493,0.009026,0.90,99.26,0.6649,true
+ADW-0183,11,2026-11-16,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,946.15,191622,360,17,1437.04,0.001879,0.047222,2.63,55.66,1.5188,true
+ADW-0184,11,2026-11-16,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1669.88,70026,1939,129,11699.20,0.027690,0.066529,0.86,12.94,7.0060,true
+ADW-0185,11,2026-11-16,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,764.00,61970,750,19,1319.17,0.012103,0.025333,1.02,40.21,1.7267,true
+ADW-0186,11,2026-11-16,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1267.19,142122,2173,34,3070.16,0.015290,0.015647,0.58,37.27,2.4228,true
+ADW-0187,11,2026-11-16,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,383.91,54861,1240,59,3795.72,0.022603,0.047581,0.31,6.51,9.8870,true
+ADW-0188,11,2026-11-16,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1798.99,49664,1001,25,1987.09,0.020155,0.024975,1.80,71.96,1.1046,true
+ADW-0189,11,2026-11-16,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,776.22,162060,259,5,317.08,0.001598,0.019305,3.00,155.24,0.4085,true
+ADW-0190,11,2026-11-16,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1366.28,70801,2477,137,11286.72,0.034985,0.055309,0.55,9.97,8.2609,true
+ADW-0191,11,2026-11-16,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1290.00,113064,782,13,713.10,0.006916,0.016624,1.65,99.23,0.5528,true
+ADW-0192,11,2026-11-16,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1478.88,36299,1859,128,10496.48,0.051214,0.068854,0.80,11.55,7.0976,true
+ADW-0193,11,2026-11-16,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1014.03,94004,1550,121,10040.41,0.016489,0.078065,0.65,8.38,9.9015,true
+ADW-0194,11,2026-11-16,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,871.49,25555,1295,82,5752.31,0.050675,0.063320,0.67,10.63,6.6005,true
+ADW-0195,11,2026-11-16,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1645.44,134518,1337,9,528.94,0.009939,0.006731,1.23,182.83,0.3215,true
+ADW-0196,11,2026-11-16,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1242.43,60350,2312,162,12744.39,0.038310,0.070069,0.54,7.67,10.2576,true
+ADW-0197,11,2026-11-16,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,247.28,37306,1041,49,3047.91,0.027904,0.047070,0.24,5.05,12.3257,true
+ADW-0198,11,2026-11-16,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,594.18,147069,923,39,3045.38,0.006276,0.042254,0.64,15.24,5.1253,true
+ADW-0199,12,2026-11-23,7,CMP-001,Aurora Trail Running - Brand Search,Aurora Trail Running Co.,Search,Sales,healthy,1183.05,31689,1619,103,6572.40,0.051090,0.063620,0.73,11.49,5.5555,true
+ADW-0200,12,2026-11-23,7,CMP-002,Aurora Trail Running - Trail Season Social,Aurora Trail Running Co.,Social,Sales,high_cpa,1419.65,147549,1539,12,637.58,0.010430,0.007797,0.92,118.30,0.4491,true
+ADW-0201,12,2026-11-23,7,CMP-003,Harborlight Home Goods - Retarget Display,Harborlight Home Goods,Display,Sales,low_ctr,937.77,185206,371,11,1015.95,0.002003,0.029650,2.53,85.25,1.0834,true
+ADW-0202,12,2026-11-23,7,CMP-004,Harborlight Home Goods - Holiday Shopping,Harborlight Home Goods,Shopping,Sales,healthy,1560.72,66695,1788,129,11372.86,0.026809,0.072148,0.87,12.10,7.2869,true
+ADW-0203,12,2026-11-23,7,CMP-005,Maple & Quill Stationery - Prospecting,Maple & Quill Stationery,Social,Leads,healthy,749.39,60203,747,15,1032.35,0.012408,0.020080,1.00,49.96,1.3776,true
+ADW-0204,12,2026-11-23,7,CMP-006,Maple & Quill Stationery - Video Launch,Maple & Quill Stationery,Video,Awareness,high_cpa,1251.56,145137,2189,33,3010.60,0.015082,0.015075,0.57,37.93,2.4055,true
+ADW-0205,12,2026-11-23,7,CMP-007,Brightfern Skincare - Newsletter Promo,Brightfern Skincare,Email,Sales,healthy,374.59,55827,1243,45,2619.45,0.022265,0.036203,0.30,8.32,6.9928,true
+ADW-0206,12,2026-11-23,7,CMP-008,Brightfern Skincare - Generic Search,Brightfern Skincare,Search,Sales,fatiguing,1765.77,47390,884,19,1597.06,0.018654,0.021493,2.00,92.94,0.9045,true
+ADW-0207,12,2026-11-23,7,CMP-009,Cobalt Kite Outdoor - Display Awareness,Cobalt Kite Outdoor,Display,Awareness,low_ctr,810.32,172508,292,5,330.65,0.001693,0.017123,2.78,162.06,0.4080,true
+ADW-0208,12,2026-11-23,7,CMP-010,Cobalt Kite Outdoor - Shopping Core,Cobalt Kite Outdoor,Shopping,Sales,healthy,1380.62,70018,2392,156,12398.87,0.034163,0.065217,0.58,8.85,8.9807,true
+ADW-0209,12,2026-11-23,7,CMP-011,Lumen & Loom Apparel - Fall Social,Lumen & Loom Apparel,Social,Sales,fatiguing,1418.37,121832,737,12,813.76,0.006049,0.016282,1.92,118.20,0.5737,true
+ADW-0210,12,2026-11-23,7,CMP-012,Lumen & Loom Apparel - Search Nonbrand,Lumen & Loom Apparel,Search,Sales,healthy,1495.55,36775,1886,127,10857.95,0.051285,0.067338,0.79,11.78,7.2602,true
+ADW-0211,12,2026-11-23,7,CMP-013,Pebble & Pine Furniture - Video Stories,Pebble & Pine Furniture,Video,Sales,improving,1106.87,97126,1631,138,11133.90,0.016793,0.084611,0.68,8.02,10.0589,true
+ADW-0212,12,2026-11-23,7,CMP-014,Pebble & Pine Furniture - Search Showroom,Pebble & Pine Furniture,Search,Leads,healthy,843.94,25292,1258,83,6149.56,0.049739,0.065978,0.67,10.17,7.2867,true
+ADW-0213,12,2026-11-23,7,CMP-015,Saffron Circuit Gadgets - Launch Social,Saffron Circuit Gadgets,Social,Sales,high_cpa,1513.22,118770,1119,6,333.54,0.009422,0.005362,1.35,252.20,0.2204,true
+ADW-0214,12,2026-11-23,7,CMP-016,Saffron Circuit Gadgets - Shopping Deals,Saffron Circuit Gadgets,Shopping,Sales,improving,1290.03,60927,2283,180,13685.73,0.037471,0.078844,0.57,7.17,10.6088,true
+ADW-0215,12,2026-11-23,7,CMP-017,Tidewater Coffee Roasters - Email Welcome,Tidewater Coffee Roasters,Email,Leads,healthy,260.03,38663,993,48,2888.23,0.025683,0.048338,0.26,5.42,11.1073,true
+ADW-0216,12,2026-11-23,7,CMP-018,Tidewater Coffee Roasters - Display Banner,Tidewater Coffee Roasters,Display,Sales,healthy,570.81,140739,958,37,2936.01,0.006807,0.038622,0.60,15.43,5.1436,true

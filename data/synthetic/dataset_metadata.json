@@ -1,0 +1,19 @@
+{
+  "dataset": "ad-spend-reduction-demo synthetic ad campaign performance",
+  "is_synthetic": true,
+  "seed": 20261218,
+  "start_date": "2026-09-07",
+  "end_date": "2026-11-29",
+  "weeks": 12,
+  "campaigns": 18,
+  "daily_rows": 1512,
+  "weekly_rows": 216,
+  "metric_definitions": {
+    "ctr": "clicks / impressions",
+    "conversion_rate": "conversions / clicks",
+    "cpc_usd": "spend_usd / clicks",
+    "cpa_usd": "spend_usd / conversions (blank when conversions = 0)",
+    "roas": "revenue_usd / spend_usd"
+  },
+  "note": "performance_profile is the generator's ground-truth label for how each campaign was simulated; drop it if the analysis should discover issues itself."
+}
