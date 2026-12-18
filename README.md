@@ -1,6 +1,6 @@
 # ad-spend-reduction-demo
 
-This repository is a proof-of-concept demo for an AI ad-spend reduction marketing project. It contains a synthetic ad-spend dataset and the Docker, CI, and deployment configuration. It has no application code.
+This repository is a proof-of-concept demo for an AI ad-spend reduction marketing project. It includes a small FastAPI application that serves the synthetic ad-spend data, alongside the Docker, CI, and deployment configuration.
 
 ## What it includes
 
@@ -13,6 +13,8 @@ This repository is a proof-of-concept demo for an AI ad-spend reduction marketin
   - `validate_datasets.py`: checks the dataset.
   - `README.md` and `dataset_metadata.json`: the data card and dataset details.
 - `Dockerfile`, `docker-compose.yml`, and `.dockerignore`: container configuration.
+- `main.py`: FastAPI endpoints for health, campaigns, underperforming campaigns, and channel summaries.
+- `requirements.txt`: application and test dependencies.
 - `.github/workflows/ci.yml`: GitHub Actions workflow that runs linting, tests, and dataset validation, then builds the Docker image without pushing it to a registry.
 - `deploy/`: deployment notes and example hosting templates. Nothing in it deploys automatically.
 
@@ -26,8 +28,13 @@ Requires Python 3.
 python3 data/synthetic/validate_datasets.py
 ```
 
-## Configuration
+## Run the application
 
-Copy `.env.example` to `.env` and fill in values locally. Never commit `.env` or API keys.
+Install dependencies and start the API locally:
 
-The container configuration expects an application that starts as `main:app` with Uvicorn and provides a `/health` endpoint. That application is not included in this proof of concept.
+```bash
+python3 -m pip install -r requirements.txt
+python3 -m uvicorn main:app --reload
+```
+
+The API is available at `http://localhost:8000`; interactive API documentation is at `/docs`. It reads campaign data directly from `data/synthetic/`. To run it in Docker, use `docker compose up --build`.
